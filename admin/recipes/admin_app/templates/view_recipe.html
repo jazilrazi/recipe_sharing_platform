@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ recipe.recipe_name }}</title>
+</head>
+<body>
+    <h1>{{ recipe.recipe_name }}</h1>
+    <p>Created by: {{ recipe.created_by.name }}</p>
+    <p>Views: {{ recipe.views }}</p>
+    <h2>Ingredients:</h2>
+            <p>{{recipe.ingredients }}</p>
+     
+    <h2>Instructions:</h2>
+    <p>{{ recipe.instructions }}</p>
+        <img src="{{ recipe.image.url }}" alt="{{ recipe.recipe_name }}" style="max-width: 400px; height: auto;">   
+
+</body>
+</html>
